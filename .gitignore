@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build outputs
+frontend/dist/
+frontend/build/
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Environment variables / secrets
+.env
+/.env
+**/.env
+**/.env.*
+
+backend/.env
+backend/.env.*
+
+# SQLite DB + generated media (do not commit binaries)
+backend/data/app.db
+backend/data/media/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
